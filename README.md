@@ -9,7 +9,6 @@
 </p>
 
 ---
-
 ## 👩‍🎓 About Me
 - 🎓 **B.Tech Computer Science & Engineering**
 - 📊 Specializing in **Big Data Analytics**
