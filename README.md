@@ -3,9 +3,9 @@
 [![Instagram](https://img.shields.io/badge/Instagram-pink?logo=instagram)](https://www.instagram.com/shraddhaj_vlogs)
 [![YouTube](https://img.shields.io/badge/YouTube-red?logo=youtube)](https://youtube.com/@shr_dvlogs)
 <h1 align="center">Hi 👋, I am Shraddha Jain </h1>
-<h3 align="center">Big Data Analyst | Machine Learning Enthusiast | B.Tech CSE</h3>
+<h3 align="center">Big Data Analyst | Machine Learning Enthusiast |learner who never defeat | B.Tech CSE</h3>
 <p align="center">
-  📊 Data • 🤖 Machine Learning • ☁️ Big Data . 
+  📊 Data • 🤖 Machine Learning • ☁️ Big Data . learner 
 </p>
 ---
 ## 👩‍🎓 About Me
