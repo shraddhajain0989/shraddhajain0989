@@ -7,6 +7,8 @@
 <p align="center">
   📊 Data • 🤖 Machine Learning • ☁️ Big Data . learner 
 </p>
+
+
 ---
 ## 👩‍🎓 About Me
 - 🎓 **B.Tech Computer Science & Engineering**
